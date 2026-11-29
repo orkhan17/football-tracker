@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T15:28:20.577Z",
+  "generatedAt": "2026-11-29T15:30:05.042Z",
   "seasons": [
     2026,
     2025
@@ -17,20 +17,20 @@
     }
   },
   "changes": {
-    "since": "2026-11-27T16:36:23.837Z",
-    "until": "2026-11-28T15:28:20.577Z",
+    "since": "2026-11-28T15:28:20.577Z",
+    "until": "2026-11-29T15:30:05.042Z",
     "items": [
       {
-        "id": 24630256,
-        "name": "Cole Palmer",
+        "id": 8051120,
+        "name": "Amir Hadziahmetovic",
         "season": 2026,
-        "competition": "Premier League",
-        "team": "Chelsea FC",
+        "competition": "efbet Liga",
+        "team": "Ludogorets Razgrad",
         "category": "league",
         "apps": 1,
         "starts": 1,
-        "minutes": 90,
-        "goals": 0,
+        "minutes": 88,
+        "goals": 1,
         "assists": 0
       }
     ],
@@ -828,10 +828,10 @@
               "name": "efbet Liga",
               "category": "league",
               "team": "Ludogorets Razgrad",
-              "apps": 3,
-              "starts": 0,
-              "minutes": 71,
-              "goals": 0,
+              "apps": 4,
+              "starts": 1,
+              "minutes": 159,
+              "goals": 1,
               "assists": 3
             },
             {
