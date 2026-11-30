@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:30:05.042Z",
+  "generatedAt": "2026-11-30T19:06:30.836Z",
   "seasons": [
     2026,
     2025
@@ -10,27 +10,27 @@
   },
   "nextMatches": {
     "Besiktas": {
-      "date": "2026-11-30T18:00:00.000Z",
+      "date": "2026-12-06T13:00:00.000Z",
       "home": "Besiktas",
-      "away": "Galatasaray",
+      "away": "Samsunspor",
       "competition": "Süper Lig"
     }
   },
   "changes": {
-    "since": "2026-11-28T15:28:20.577Z",
-    "until": "2026-11-29T15:30:05.042Z",
+    "since": "2026-11-29T15:30:05.042Z",
+    "until": "2026-11-30T19:06:30.836Z",
     "items": [
       {
-        "id": 8051120,
-        "name": "Amir Hadziahmetovic",
+        "id": 44289644,
+        "name": "Emre Bilgin",
         "season": 2026,
-        "competition": "efbet Liga",
-        "team": "Ludogorets Razgrad",
+        "competition": "Süper Lig",
+        "team": "Eyüpspor",
         "category": "league",
         "apps": 1,
         "starts": 1,
-        "minutes": 88,
-        "goals": 1,
+        "minutes": 90,
+        "goals": 0,
         "assists": 0
       }
     ],
@@ -463,9 +463,9 @@
               "name": "Süper Lig",
               "category": "league",
               "team": "Eyüpspor",
-              "apps": 5,
-              "starts": 4,
-              "minutes": 405,
+              "apps": 6,
+              "starts": 5,
+              "minutes": 495,
               "goals": 0,
               "assists": 0
             }
