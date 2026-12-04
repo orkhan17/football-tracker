@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:07:20.783Z",
+  "generatedAt": "2026-12-04T14:46:31.194Z",
   "seasons": [
     2026,
     2025
@@ -17,19 +17,58 @@
     }
   },
   "changes": {
-    "since": "2026-12-02T02:14:50.713Z",
-    "until": "2026-12-03T07:07:20.783Z",
+    "since": "2026-12-03T07:07:20.783Z",
+    "until": "2026-12-04T14:46:31.194Z",
     "items": [
       {
-        "id": 85307453,
-        "name": "Devrim Şahin",
+        "id": 24630256,
+        "name": "Cole Palmer",
         "season": 2026,
-        "competition": "Türkiye Kupasi",
-        "team": "Bodrum FK",
-        "category": "cup",
+        "competition": "Premier League",
+        "team": "Chelsea FC",
+        "category": "league",
         "apps": 1,
         "starts": 1,
-        "minutes": 49,
+        "minutes": 90,
+        "goals": 0,
+        "assists": 0
+      },
+      {
+        "id": 8051120,
+        "name": "Amir Hadziahmetovic",
+        "season": 2026,
+        "competition": "efbet Liga",
+        "team": "Ludogorets Razgrad",
+        "category": "league",
+        "apps": 1,
+        "starts": 1,
+        "minutes": 73,
+        "goals": 0,
+        "assists": 0
+      },
+      {
+        "id": 5000492,
+        "name": "Salih Uçan",
+        "season": 2026,
+        "competition": "Süper Lig",
+        "team": "Genclerbirligi Ankara",
+        "category": "league",
+        "apps": 1,
+        "starts": 0,
+        "minutes": 45,
+        "goals": 0,
+        "assists": 0
+      },
+      {
+        "id": 317485,
+        "name": "Ersin Destanoğlu",
+        "season": 2026,
+        "competition": "UAE Pro League",
+        "team": "Al-Jazira Club",
+        "category": "league",
+        "apps": 1,
+        "starts": 1,
+        "minutes": 90,
         "goals": 0,
         "assists": 0
       }
@@ -184,9 +223,9 @@
               "name": "Premier League",
               "category": "league",
               "team": "Chelsea FC",
-              "apps": 12,
-              "starts": 12,
-              "minutes": 1061,
+              "apps": 13,
+              "starts": 13,
+              "minutes": 1151,
               "goals": 3,
               "assists": 3
             },
@@ -828,9 +867,9 @@
               "name": "efbet Liga",
               "category": "league",
               "team": "Ludogorets Razgrad",
-              "apps": 4,
-              "starts": 1,
-              "minutes": 159,
+              "apps": 5,
+              "starts": 2,
+              "minutes": 232,
               "goals": 1,
               "assists": 3
             },
@@ -948,9 +987,9 @@
               "name": "Süper Lig",
               "category": "league",
               "team": "Genclerbirligi Ankara",
-              "apps": 11,
+              "apps": 12,
               "starts": 2,
-              "minutes": 312,
+              "minutes": 357,
               "goals": 0,
               "assists": 0
             }
@@ -1158,9 +1197,9 @@
               "name": "UAE Pro League",
               "category": "league",
               "team": "Al-Jazira Club",
-              "apps": 8,
-              "starts": 8,
-              "minutes": 720,
+              "apps": 9,
+              "starts": 9,
+              "minutes": 810,
               "goals": 0,
               "assists": 0
             },
