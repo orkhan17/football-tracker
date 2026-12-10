@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T20:49:12.639Z",
+  "generatedAt": "2026-12-10T22:33:13.121Z",
   "seasons": [
     2026,
     2025
@@ -10,26 +10,26 @@
   },
   "nextMatches": {
     "Besiktas": {
-      "date": "2026-12-10T20:00:00.000Z",
-      "home": "Bayer Leverkusen",
+      "date": "2026-12-14T17:00:00.000Z",
+      "home": "Gazişehir Gaziantep",
       "away": "Besiktas",
-      "competition": "UEFA Europa League"
+      "competition": "Süper Lig"
     }
   },
   "changes": {
-    "since": "2026-12-07T19:09:43.957Z",
-    "until": "2026-12-09T20:49:12.639Z",
+    "since": "2026-12-09T20:49:12.639Z",
+    "until": "2026-12-10T22:33:13.121Z",
     "items": [
       {
-        "id": 33320,
-        "name": "João Mário",
+        "id": 317485,
+        "name": "Ersin Destanoğlu",
         "season": 2026,
-        "competition": "UEFA Champions League",
-        "team": "AEK Athens",
+        "competition": "AFC Champions League Two",
+        "team": "Al-Jazira Club",
         "category": "europe",
         "apps": 1,
-        "starts": 0,
-        "minutes": 26,
+        "starts": 1,
+        "minutes": 90,
         "goals": 0,
         "assists": 0
       }
@@ -1178,9 +1178,9 @@
               "name": "AFC Champions League Two",
               "category": "europe",
               "team": "Al-Jazira Club",
-              "apps": 5,
-              "starts": 5,
-              "minutes": 450,
+              "apps": 6,
+              "starts": 6,
+              "minutes": 540,
               "goals": 0,
               "assists": 0
             }
