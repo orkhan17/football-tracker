@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:16:38.861Z",
+  "generatedAt": "2026-12-16T17:09:20.432Z",
   "seasons": [
     2026,
     2025
@@ -17,175 +17,32 @@
     }
   },
   "changes": {
-    "since": "2026-12-15T01:30:14.086Z",
-    "until": "2026-12-16T02:16:38.861Z",
+    "since": "2026-12-16T02:16:38.861Z",
+    "until": "2026-12-16T17:09:20.432Z",
     "items": [
       {
-        "id": 5982109,
-        "name": "Orkun Kökçü",
+        "id": 8051120,
+        "name": "Amir Hadziahmetovic",
         "season": 2026,
-        "competition": "Süper Lig",
-        "team": "Beşiktaş JK",
+        "competition": "efbet Liga",
+        "team": "Ludogorets Razgrad",
         "category": "league",
+        "apps": 1,
+        "starts": 1,
+        "minutes": 69,
+        "goals": 0,
+        "assists": 0
+      },
+      {
+        "id": 8051120,
+        "name": "Amir Hadziahmetovic",
+        "season": 2026,
+        "competition": "Bulgarian Cup",
+        "team": "Ludogorets Razgrad",
+        "category": "cup",
         "apps": 1,
         "starts": 1,
         "minutes": 90,
-        "goals": 0,
-        "assists": 1
-      },
-      {
-        "id": 92407,
-        "name": "Rafa Silva",
-        "season": 2026,
-        "competition": "Liga Portugal",
-        "team": "SL Benfica",
-        "category": "league",
-        "apps": 1,
-        "starts": 0,
-        "minutes": 17,
-        "goals": 0,
-        "assists": 0
-      },
-      {
-        "id": 64393,
-        "name": "Alexander Nübel",
-        "season": 2026,
-        "competition": "Süper Lig",
-        "team": "Beşiktaş JK",
-        "category": "league",
-        "apps": 1,
-        "starts": 1,
-        "minutes": 90,
-        "goals": 0,
-        "assists": 0
-      },
-      {
-        "id": 320061,
-        "name": "Rıdvan Yılmaz",
-        "season": 2026,
-        "competition": "Süper Lig",
-        "team": "Beşiktaş JK",
-        "category": "league",
-        "apps": 1,
-        "starts": 0,
-        "minutes": 8,
-        "goals": 0,
-        "assists": 0
-      },
-      {
-        "id": 238273,
-        "name": "Tiago Djaló",
-        "season": 2026,
-        "competition": "Süper Lig",
-        "team": "Beşiktaş JK",
-        "category": "league",
-        "apps": 1,
-        "starts": 1,
-        "minutes": 90,
-        "goals": 0,
-        "assists": 0
-      },
-      {
-        "id": 478807,
-        "name": "Amir Murillo",
-        "season": 2026,
-        "competition": "Süper Lig",
-        "team": "Beşiktaş JK",
-        "category": "league",
-        "apps": 1,
-        "starts": 1,
-        "minutes": 90,
-        "goals": 0,
-        "assists": 0
-      },
-      {
-        "id": 3994081,
-        "name": "Salih Özcan",
-        "season": 2026,
-        "competition": "Süper Lig",
-        "team": "Beşiktaş JK",
-        "category": "league",
-        "apps": 1,
-        "starts": 1,
-        "minutes": 90,
-        "goals": 0,
-        "assists": 0
-      },
-      {
-        "id": 29271242,
-        "name": "Fabio Miretti",
-        "season": 2026,
-        "competition": "Süper Lig",
-        "team": "Beşiktaş JK",
-        "category": "league",
-        "apps": 1,
-        "starts": 0,
-        "minutes": 33,
-        "goals": 0,
-        "assists": 0
-      },
-      {
-        "id": 88543,
-        "name": "Václav Černý",
-        "season": 2026,
-        "competition": "Süper Lig",
-        "team": "Beşiktaş JK",
-        "category": "league",
-        "apps": 1,
-        "starts": 1,
-        "minutes": 57,
-        "goals": 0,
-        "assists": 0
-      },
-      {
-        "id": 53635211,
-        "name": "Kassoum Ouattara",
-        "season": 2026,
-        "competition": "Süper Lig",
-        "team": "Beşiktaş JK",
-        "category": "league",
-        "apps": 1,
-        "starts": 1,
-        "minutes": 82,
-        "goals": 0,
-        "assists": 0
-      },
-      {
-        "id": 51021698,
-        "name": "Junior Olaitan",
-        "season": 2026,
-        "competition": "Süper Lig",
-        "team": "Beşiktaş JK",
-        "category": "league",
-        "apps": 1,
-        "starts": 1,
-        "minutes": 57,
-        "goals": 0,
-        "assists": 0
-      },
-      {
-        "id": 59189711,
-        "name": "Ümit Akdağ",
-        "season": 2026,
-        "competition": "Süper Lig",
-        "team": "Beşiktaş JK",
-        "category": "league",
-        "apps": 1,
-        "starts": 0,
-        "minutes": 8,
-        "goals": 0,
-        "assists": 0
-      },
-      {
-        "id": 4077318,
-        "name": "Milot Rashica",
-        "season": 2026,
-        "competition": "Süper Lig",
-        "team": "Beşiktaş JK",
-        "category": "league",
-        "apps": 1,
-        "starts": 0,
-        "minutes": 33,
         "goals": 0,
         "assists": 0
       }
@@ -984,9 +841,9 @@
               "name": "efbet Liga",
               "category": "league",
               "team": "Ludogorets Razgrad",
-              "apps": 5,
-              "starts": 2,
-              "minutes": 232,
+              "apps": 6,
+              "starts": 3,
+              "minutes": 301,
               "goals": 1,
               "assists": 3
             },
@@ -994,9 +851,9 @@
               "name": "Bulgarian Cup",
               "category": "cup",
               "team": "Ludogorets Razgrad",
-              "apps": 1,
-              "starts": 1,
-              "minutes": 45,
+              "apps": 2,
+              "starts": 2,
+              "minutes": 135,
               "goals": 0,
               "assists": 0
             },
@@ -3491,12 +3348,15 @@
       "id": 76965399,
       "seasons": {
         "2025": {
-          "competitions": []
+          "competitions": [],
+          "stale": true
         },
         "2026": {
-          "competitions": []
+          "competitions": [],
+          "stale": true
         }
       },
+      "error": "HTTP 429 for /football/players/76965399/statistics: You have exceeded the DAILY quota for Requests on your current plan, BASIC. Upgrade your plan at https://rapidapi.com/highlightly-api-highlightly-api-default/api/sport-highlights-api",
       "fullName": null
     },
     {
@@ -3550,7 +3410,8 @@
               "goals": 0,
               "assists": 0
             }
-          ]
+          ],
+          "stale": true
         },
         "2026": {
           "competitions": [
@@ -3574,9 +3435,11 @@
               "goals": 1,
               "assists": 0
             }
-          ]
+          ],
+          "stale": true
         }
       },
+      "error": "Skipped: request quota reached",
       "fullName": "Milot Rashica"
     },
     {
@@ -3610,12 +3473,15 @@
               "goals": 0,
               "assists": 0
             }
-          ]
+          ],
+          "stale": true
         },
         "2026": {
-          "competitions": []
+          "competitions": [],
+          "stale": true
         }
       },
+      "error": "Skipped: request quota reached",
       "fullName": "Can Keles"
     },
     {
@@ -3659,7 +3525,8 @@
               "goals": 0,
               "assists": 0
             }
-          ]
+          ],
+          "stale": true
         },
         "2026": {
           "competitions": [
@@ -3693,9 +3560,11 @@
               "goals": 1,
               "assists": 0
             }
-          ]
+          ],
+          "stale": true
         }
       },
+      "error": "Skipped: request quota reached",
       "fullName": "Semih Kılıçsoy"
     },
     {
@@ -3739,7 +3608,8 @@
               "goals": 0,
               "assists": 0
             }
-          ]
+          ],
+          "stale": true
         },
         "2026": {
           "competitions": [
@@ -3753,9 +3623,11 @@
               "goals": 0,
               "assists": 0
             }
-          ]
+          ],
+          "stale": true
         }
       },
+      "error": "Skipped: request quota reached",
       "fullName": "Mustafa Erhan Hekimoğlu"
     },
     {
@@ -3779,7 +3651,8 @@
               "goals": 0,
               "assists": 0
             }
-          ]
+          ],
+          "stale": true
         },
         "2026": {
           "competitions": [
@@ -3793,9 +3666,11 @@
               "goals": 0,
               "assists": 0
             }
-          ]
+          ],
+          "stale": true
         }
       },
+      "error": "Skipped: request quota reached",
       "fullName": "Sami Bircan Ahmet"
     }
   ]
