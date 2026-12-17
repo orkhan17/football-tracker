@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:09:20.432Z",
+  "generatedAt": "2026-12-17T12:57:24.391Z",
   "seasons": [
     2026,
     2025
@@ -17,37 +17,31 @@
     }
   },
   "changes": {
-    "since": "2026-12-16T02:16:38.861Z",
-    "until": "2026-12-16T17:09:20.432Z",
+    "since": "2026-12-16T17:09:20.432Z",
+    "until": "2026-12-17T12:57:24.391Z",
     "items": [
       {
-        "id": 8051120,
-        "name": "Amir Hadziahmetovic",
+        "id": 33320,
+        "name": "João Mário",
         "season": 2026,
-        "competition": "efbet Liga",
-        "team": "Ludogorets Razgrad",
+        "competition": "Super League 1",
+        "team": "AEK Athens",
         "category": "league",
         "apps": 1,
-        "starts": 1,
-        "minutes": 69,
-        "goals": 0,
-        "assists": 0
-      },
-      {
-        "id": 8051120,
-        "name": "Amir Hadziahmetovic",
-        "season": 2026,
-        "competition": "Bulgarian Cup",
-        "team": "Ludogorets Razgrad",
-        "category": "cup",
-        "apps": 1,
-        "starts": 1,
-        "minutes": 90,
+        "starts": 0,
+        "minutes": 8,
         "goals": 0,
         "assists": 0
       }
     ],
-    "added": []
+    "added": [
+      "Azem Yortaç",
+      "Milot Rashica",
+      "Can Keleş",
+      "Semih Kılıçsoy",
+      "Mustafa Hekimoğlu",
+      "Ahmet Sami Bircan"
+    ]
   },
   "players": [
     {
@@ -733,9 +727,9 @@
               "name": "Super League 1",
               "category": "league",
               "team": "AEK Athens",
-              "apps": 3,
+              "apps": 4,
               "starts": 1,
-              "minutes": 134,
+              "minutes": 142,
               "goals": 0,
               "assists": 2
             },
@@ -3348,15 +3342,12 @@
       "id": 76965399,
       "seasons": {
         "2025": {
-          "competitions": [],
-          "stale": true
+          "competitions": []
         },
         "2026": {
-          "competitions": [],
-          "stale": true
+          "competitions": []
         }
       },
-      "error": "HTTP 429 for /football/players/76965399/statistics: You have exceeded the DAILY quota for Requests on your current plan, BASIC. Upgrade your plan at https://rapidapi.com/highlightly-api-highlightly-api-default/api/sport-highlights-api",
       "fullName": null
     },
     {
@@ -3410,8 +3401,7 @@
               "goals": 0,
               "assists": 0
             }
-          ],
-          "stale": true
+          ]
         },
         "2026": {
           "competitions": [
@@ -3435,11 +3425,9 @@
               "goals": 1,
               "assists": 0
             }
-          ],
-          "stale": true
+          ]
         }
       },
-      "error": "Skipped: request quota reached",
       "fullName": "Milot Rashica"
     },
     {
@@ -3473,15 +3461,12 @@
               "goals": 0,
               "assists": 0
             }
-          ],
-          "stale": true
+          ]
         },
         "2026": {
-          "competitions": [],
-          "stale": true
+          "competitions": []
         }
       },
-      "error": "Skipped: request quota reached",
       "fullName": "Can Keles"
     },
     {
@@ -3525,8 +3510,7 @@
               "goals": 0,
               "assists": 0
             }
-          ],
-          "stale": true
+          ]
         },
         "2026": {
           "competitions": [
@@ -3560,11 +3544,9 @@
               "goals": 1,
               "assists": 0
             }
-          ],
-          "stale": true
+          ]
         }
       },
-      "error": "Skipped: request quota reached",
       "fullName": "Semih Kılıçsoy"
     },
     {
@@ -3608,8 +3590,7 @@
               "goals": 0,
               "assists": 0
             }
-          ],
-          "stale": true
+          ]
         },
         "2026": {
           "competitions": [
@@ -3623,11 +3604,9 @@
               "goals": 0,
               "assists": 0
             }
-          ],
-          "stale": true
+          ]
         }
       },
-      "error": "Skipped: request quota reached",
       "fullName": "Mustafa Erhan Hekimoğlu"
     },
     {
@@ -3651,8 +3630,7 @@
               "goals": 0,
               "assists": 0
             }
-          ],
-          "stale": true
+          ]
         },
         "2026": {
           "competitions": [
@@ -3666,11 +3644,9 @@
               "goals": 0,
               "assists": 0
             }
-          ],
-          "stale": true
+          ]
         }
       },
-      "error": "Skipped: request quota reached",
       "fullName": "Sami Bircan Ahmet"
     }
   ]
