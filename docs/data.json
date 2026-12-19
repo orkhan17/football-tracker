@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:37:52.124Z",
+  "generatedAt": "2026-12-19T11:58:29.208Z",
   "seasons": [
     2026,
     2025
@@ -17,19 +17,19 @@
     }
   },
   "changes": {
-    "since": "2026-12-17T12:57:24.391Z",
-    "until": "2026-12-18T12:37:52.124Z",
+    "since": "2026-12-18T12:37:52.124Z",
+    "until": "2026-12-19T11:58:29.208Z",
     "items": [
       {
-        "id": 92407,
-        "name": "Rafa Silva",
+        "id": 44289644,
+        "name": "Emre Bilgin",
         "season": 2026,
-        "competition": "Taça de Portugal",
-        "team": "SL Benfica",
-        "category": "cup",
-        "apps": 1,
-        "starts": 1,
-        "minutes": 66,
+        "competition": "Süper Lig",
+        "team": "Eyüpspor",
+        "category": "league",
+        "apps": 2,
+        "starts": 2,
+        "minutes": 107,
         "goals": 0,
         "assists": 0
       }
@@ -463,9 +463,9 @@
               "name": "Süper Lig",
               "category": "league",
               "team": "Eyüpspor",
-              "apps": 7,
-              "starts": 6,
-              "minutes": 585,
+              "apps": 9,
+              "starts": 8,
+              "minutes": 692,
               "goals": 0,
               "assists": 0
             }
