@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:46:34.751Z",
+  "generatedAt": "2026-12-25T13:39:57.838Z",
   "seasons": [
     2026,
     2025
@@ -10,39 +10,234 @@
   },
   "nextMatches": {
     "Besiktas": {
-      "date": "2026-12-24T17:30:00.000Z",
-      "home": "Besiktas",
-      "away": "Eskişehirspor",
-      "competition": "Cup"
+      "date": "2027-01-17T16:00:00.000Z",
+      "home": "Goztepe",
+      "away": "Besiktas",
+      "competition": "Süper Lig"
     }
   },
   "changes": {
-    "since": "2026-12-23T13:41:22.502Z",
-    "until": "2026-12-24T13:46:34.751Z",
+    "since": "2026-12-24T13:46:34.751Z",
+    "until": "2026-12-25T13:39:57.838Z",
     "items": [
       {
-        "id": 33320,
-        "name": "João Mário",
+        "id": 88692639,
+        "name": "Gökhan Sazdağı",
         "season": 2026,
-        "competition": "Super League 1",
-        "team": "AEK Athens",
-        "category": "league",
+        "competition": "Türkiye Kupasi",
+        "team": "Corum FK",
+        "category": "cup",
         "apps": 1,
-        "starts": 0,
-        "minutes": 9,
+        "starts": 1,
+        "minutes": 79,
         "goals": 0,
         "assists": 0
       },
       {
-        "id": 9981027,
-        "name": "Tayyip Talha Sanuç",
+        "id": 60542433,
+        "name": "Yasin Özcan",
         "season": 2026,
         "competition": "Türkiye Kupasi",
-        "team": "Caykur Rizespor",
+        "team": "Beşiktaş JK",
+        "category": "cup",
+        "apps": 1,
+        "starts": 0,
+        "minutes": 22,
+        "goals": 0,
+        "assists": 0
+      },
+      {
+        "id": 320061,
+        "name": "Rıdvan Yılmaz",
+        "season": 2026,
+        "competition": "Türkiye Kupasi",
+        "team": "Beşiktaş JK",
         "category": "cup",
         "apps": 1,
         "starts": 1,
-        "minutes": 63,
+        "minutes": 68,
+        "goals": 0,
+        "assists": 0
+      },
+      {
+        "id": 238273,
+        "name": "Tiago Djaló",
+        "season": 2026,
+        "competition": "Türkiye Kupasi",
+        "team": "Beşiktaş JK",
+        "category": "cup",
+        "apps": 1,
+        "starts": 1,
+        "minutes": 90,
+        "goals": 0,
+        "assists": 0
+      },
+      {
+        "id": 3994081,
+        "name": "Salih Özcan",
+        "season": 2026,
+        "competition": "Türkiye Kupasi",
+        "team": "Beşiktaş JK",
+        "category": "cup",
+        "apps": 1,
+        "starts": 0,
+        "minutes": 22,
+        "goals": 0,
+        "assists": 0
+      },
+      {
+        "id": 29271242,
+        "name": "Fabio Miretti",
+        "season": 2026,
+        "competition": "Türkiye Kupasi",
+        "team": "Beşiktaş JK",
+        "category": "cup",
+        "apps": 1,
+        "starts": 1,
+        "minutes": 90,
+        "goals": 0,
+        "assists": 1
+      },
+      {
+        "id": 4896969,
+        "name": "Dušan Vlahović",
+        "season": 2026,
+        "competition": "Türkiye Kupasi",
+        "team": "Beşiktaş JK",
+        "category": "cup",
+        "apps": 1,
+        "starts": 0,
+        "minutes": 22,
+        "goals": 0,
+        "assists": 0
+      },
+      {
+        "id": 8066898,
+        "name": "Doğan Alemdar",
+        "season": 2026,
+        "competition": "Türkiye Kupasi",
+        "team": "Beşiktaş JK",
+        "category": "cup",
+        "apps": 1,
+        "starts": 1,
+        "minutes": 90,
+        "goals": 0,
+        "assists": 0
+      },
+      {
+        "id": 63540897,
+        "name": "Taylan Bulut",
+        "season": 2026,
+        "competition": "Türkiye Kupasi",
+        "team": "Beşiktaş JK",
+        "category": "cup",
+        "apps": 1,
+        "starts": 1,
+        "minutes": 90,
+        "goals": 0,
+        "assists": 2
+      },
+      {
+        "id": 71938818,
+        "name": "İlhan Fakılı",
+        "season": 2026,
+        "competition": "Türkiye Kupasi",
+        "team": "Beşiktaş JK",
+        "category": "cup",
+        "apps": 1,
+        "starts": 1,
+        "minutes": 68,
+        "goals": 0,
+        "assists": 0
+      },
+      {
+        "id": 321832,
+        "name": "Kartal Kayra Yılmaz",
+        "season": 2026,
+        "competition": "Türkiye Kupasi",
+        "team": "Beşiktaş JK",
+        "category": "cup",
+        "apps": 1,
+        "starts": 1,
+        "minutes": 68,
+        "goals": 1,
+        "assists": 0
+      },
+      {
+        "id": 3024700,
+        "name": "Wilfred Ndidi",
+        "season": 2026,
+        "competition": "Türkiye Kupasi",
+        "team": "Beşiktaş JK",
+        "category": "cup",
+        "apps": 1,
+        "starts": 1,
+        "minutes": 68,
+        "goals": 0,
+        "assists": 0
+      },
+      {
+        "id": 50367394,
+        "name": "Ernest Poku",
+        "season": 2026,
+        "competition": "Türkiye Kupasi",
+        "team": "Beşiktaş JK",
+        "category": "cup",
+        "apps": 1,
+        "starts": 1,
+        "minutes": 90,
+        "goals": 0,
+        "assists": 0
+      },
+      {
+        "id": 5588464,
+        "name": "Hyeon-gyu Oh",
+        "season": 2026,
+        "competition": "Türkiye Kupasi",
+        "team": "Beşiktaş JK",
+        "category": "cup",
+        "apps": 1,
+        "starts": 1,
+        "minutes": 75,
+        "goals": 1,
+        "assists": 0
+      },
+      {
+        "id": 59189711,
+        "name": "Ümit Akdağ",
+        "season": 2026,
+        "competition": "Türkiye Kupasi",
+        "team": "Beşiktaş JK",
+        "category": "cup",
+        "apps": 1,
+        "starts": 1,
+        "minutes": 90,
+        "goals": 0,
+        "assists": 0
+      },
+      {
+        "id": 4077318,
+        "name": "Milot Rashica",
+        "season": 2026,
+        "competition": "Türkiye Kupasi",
+        "team": "Beşiktaş JK",
+        "category": "cup",
+        "apps": 1,
+        "starts": 0,
+        "minutes": 22,
+        "goals": 3,
+        "assists": 0
+      },
+      {
+        "id": 54187441,
+        "name": "Semih Kılıçsoy",
+        "season": 2026,
+        "competition": "Türkiye Kupasi",
+        "team": "Beşiktaş JK",
+        "category": "cup",
+        "apps": 1,
+        "starts": 0,
+        "minutes": 15,
         "goals": 0,
         "assists": 0
       }
@@ -452,6 +647,16 @@
               "minutes": 950,
               "goals": 0,
               "assists": 2
+            },
+            {
+              "name": "Türkiye Kupasi",
+              "category": "cup",
+              "team": "Corum FK",
+              "apps": 1,
+              "starts": 1,
+              "minutes": 79,
+              "goals": 0,
+              "assists": 0
             }
           ]
         }
@@ -1427,6 +1632,16 @@
               "assists": 0
             },
             {
+              "name": "Türkiye Kupasi",
+              "category": "cup",
+              "team": "Beşiktaş JK",
+              "apps": 1,
+              "starts": 0,
+              "minutes": 22,
+              "goals": 0,
+              "assists": 0
+            },
+            {
               "name": "UEFA Europa League",
               "category": "europe",
               "team": "Beşiktaş JK",
@@ -1736,6 +1951,16 @@
               "assists": 1
             },
             {
+              "name": "Türkiye Kupasi",
+              "category": "cup",
+              "team": "Beşiktaş JK",
+              "apps": 1,
+              "starts": 1,
+              "minutes": 68,
+              "goals": 0,
+              "assists": 0
+            },
+            {
               "name": "UEFA Europa League",
               "category": "europe",
               "team": "Beşiktaş JK",
@@ -1894,6 +2119,16 @@
               "minutes": 616,
               "goals": 0,
               "assists": 1
+            },
+            {
+              "name": "Türkiye Kupasi",
+              "category": "cup",
+              "team": "Beşiktaş JK",
+              "apps": 1,
+              "starts": 1,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0
             },
             {
               "name": "UEFA Europa League",
@@ -2076,6 +2311,16 @@
               "assists": 1
             },
             {
+              "name": "Türkiye Kupasi",
+              "category": "cup",
+              "team": "Beşiktaş JK",
+              "apps": 1,
+              "starts": 0,
+              "minutes": 22,
+              "goals": 0,
+              "assists": 0
+            },
+            {
               "name": "UEFA Europa League",
               "category": "europe",
               "team": "Beşiktaş JK",
@@ -2246,6 +2491,16 @@
               "assists": 0
             },
             {
+              "name": "Türkiye Kupasi",
+              "category": "cup",
+              "team": "Beşiktaş JK",
+              "apps": 1,
+              "starts": 1,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 1
+            },
+            {
               "name": "UEFA Europa League",
               "category": "europe",
               "team": "Beşiktaş JK",
@@ -2396,6 +2651,16 @@
               "assists": 2
             },
             {
+              "name": "Türkiye Kupasi",
+              "category": "cup",
+              "team": "Beşiktaş JK",
+              "apps": 1,
+              "starts": 0,
+              "minutes": 22,
+              "goals": 0,
+              "assists": 0
+            },
+            {
               "name": "UEFA Europa League",
               "category": "europe",
               "team": "Beşiktaş JK",
@@ -2445,6 +2710,16 @@
         },
         "2026": {
           "competitions": [
+            {
+              "name": "Türkiye Kupasi",
+              "category": "cup",
+              "team": "Beşiktaş JK",
+              "apps": 1,
+              "starts": 1,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0
+            },
             {
               "name": "UEFA Europa League",
               "category": "europe",
@@ -2696,6 +2971,16 @@
               "assists": 0
             },
             {
+              "name": "Türkiye Kupasi",
+              "category": "cup",
+              "team": "Beşiktaş JK",
+              "apps": 1,
+              "starts": 1,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 2
+            },
+            {
               "name": "UEFA Europa League",
               "category": "europe",
               "team": "Beşiktaş JK",
@@ -2856,6 +3141,16 @@
               "assists": 2
             },
             {
+              "name": "Türkiye Kupasi",
+              "category": "cup",
+              "team": "Beşiktaş JK",
+              "apps": 1,
+              "starts": 1,
+              "minutes": 68,
+              "goals": 0,
+              "assists": 0
+            },
+            {
               "name": "UEFA Europa League",
               "category": "europe",
               "team": "Beşiktaş JK",
@@ -2946,6 +3241,16 @@
               "assists": 0
             },
             {
+              "name": "Türkiye Kupasi",
+              "category": "cup",
+              "team": "Beşiktaş JK",
+              "apps": 1,
+              "starts": 1,
+              "minutes": 68,
+              "goals": 1,
+              "assists": 0
+            },
+            {
               "name": "UEFA Europa League",
               "category": "europe",
               "team": "Beşiktaş JK",
@@ -3024,6 +3329,16 @@
               "minutes": 517,
               "goals": 0,
               "assists": 1
+            },
+            {
+              "name": "Türkiye Kupasi",
+              "category": "cup",
+              "team": "Beşiktaş JK",
+              "apps": 1,
+              "starts": 1,
+              "minutes": 68,
+              "goals": 0,
+              "assists": 0
             },
             {
               "name": "UEFA Europa League",
@@ -3126,6 +3441,16 @@
               "assists": 1
             },
             {
+              "name": "Türkiye Kupasi",
+              "category": "cup",
+              "team": "Beşiktaş JK",
+              "apps": 1,
+              "starts": 1,
+              "minutes": 90,
+              "goals": 0,
+              "assists": 0
+            },
+            {
               "name": "UEFA Europa League",
               "category": "europe",
               "team": "Beşiktaş JK",
@@ -3226,6 +3551,16 @@
               "assists": 2
             },
             {
+              "name": "Türkiye Kupasi",
+              "category": "cup",
+              "team": "Beşiktaş JK",
+              "apps": 1,
+              "starts": 1,
+              "minutes": 75,
+              "goals": 1,
+              "assists": 0
+            },
+            {
               "name": "UEFA Europa League",
               "category": "europe",
               "team": "Beşiktaş JK",
@@ -3320,6 +3655,16 @@
               "apps": 3,
               "starts": 3,
               "minutes": 270,
+              "goals": 0,
+              "assists": 0
+            },
+            {
+              "name": "Türkiye Kupasi",
+              "category": "cup",
+              "team": "Beşiktaş JK",
+              "apps": 1,
+              "starts": 1,
+              "minutes": 90,
               "goals": 0,
               "assists": 0
             },
@@ -3419,6 +3764,16 @@
               "starts": 0,
               "minutes": 61,
               "goals": 0,
+              "assists": 0
+            },
+            {
+              "name": "Türkiye Kupasi",
+              "category": "cup",
+              "team": "Beşiktaş JK",
+              "apps": 1,
+              "starts": 0,
+              "minutes": 22,
+              "goals": 3,
               "assists": 0
             },
             {
@@ -3527,6 +3882,16 @@
               "apps": 2,
               "starts": 1,
               "minutes": 67,
+              "goals": 0,
+              "assists": 0
+            },
+            {
+              "name": "Türkiye Kupasi",
+              "category": "cup",
+              "team": "Beşiktaş JK",
+              "apps": 1,
+              "starts": 0,
+              "minutes": 15,
               "goals": 0,
               "assists": 0
             },
